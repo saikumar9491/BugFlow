@@ -214,8 +214,12 @@ See [CODE0_EXPERIENCE.md](./CODE0_EXPERIENCE.md) (template ready for genuine Cod
 
 ## Screenshots & Demo Video
 
-- **Screenshots:** *(Add genuine screenshots after final manual QA)*
-- **Demo Video Link:** *(Placeholder — add link before submission)*
+### Mobile Dark Mode — Landing Page (Verified at 390×844)
+![BugFlow AI Mobile Dark Mode](./docs/screenshots/mobile-dark-home.png)
+
+*(Add desktop dashboard, Kanban board, analytics, and AI analyzer screenshots after completing the remaining authenticated manual QA checks.)*
+
+- **Demo Video Link:** *(Placeholder — record and add link before submission)*
 
 ---
 

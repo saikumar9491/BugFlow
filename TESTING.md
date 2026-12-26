@@ -36,10 +36,12 @@ Latest run result: **Passed** (0 errors, 0 chunk-size warnings, initial chunk `3
 
 ---
 
-## Manual QA Checklist (To Complete Before Submission)
+## Manual QA Checklist (Status)
 
-- [ ] Seed initial Admin via `npm run seed:admin` with real local `.env` credentials.
-- [ ] Register a Developer and a Tester via `/register` and confirm Admin role is unavailable.
+- [x] Seed initial Admin via `npm run seed:admin` with real local `.env` credentials (`admin@bugflow.local` seeded to Atlas `bugflow_ai`; password subsequently rotated).
+- [x] Verify `/register` displays ONLY `Developer` and `Tester / QA` role options (Admin role unavailable) and `/login` password show/hide toggle works.
+- [x] Verify public routes (`/`, `/features`, `/how-it-works`, `/about`, `/login`, `/register`) render with zero console errors.
+- [x] Test light/dark mode and mobile responsiveness (`390×844`, no horizontal overflow, mobile menu drawer works; added `aria-expanded` on mobile menu button).
 - [ ] Create a project as Admin, add Developer and Tester members.
 - [ ] Report a bug with a screenshot as Tester; verify live duplicate check banner and priority suggestion.
 - [ ] Assign the bug to the Developer as Admin; verify Developer receives notification bell alert.
@@ -48,5 +50,4 @@ Latest run result: **Passed** (0 errors, 0 chunk-size warnings, initial chunk `3
 - [ ] Verify Dashboard KPIs and Analytics charts match actual MongoDB records.
 - [ ] Test Error Log Analyzer with a real `.log` or `.txt` file.
 - [ ] Verify API Health Monitor blocks `http://localhost:5000` and probes an authorized public HTTPS URL.
-- [ ] Test light/dark mode and mobile responsiveness (`< 768px`).
 - [ ] Optionally configure a real `AI_PROVIDER`, `AI_MODEL`, and `AI_API_KEY` in `server/.env` and verify live AI Bug Analyzer output.
