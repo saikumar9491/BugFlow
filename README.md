@@ -227,7 +227,7 @@ Planned & documented tasks in [CODE0_EXPERIENCE.md](./CODE0_EXPERIENCE.md) *(res
 
 *(Add desktop dashboard, Kanban board, analytics, and AI analyzer screenshots after completing the remaining authenticated manual QA checks.)*
 
-- **Demo Video Link:** *(Placeholder — record and add link before submission)*
+- **Demo Video Link:** [Watch BugFlow AI Demo (Google Drive)](https://drive.google.com/drive/folders/1_UkWeDkmWJPSTSrBYsTCuXgDXexH-Adx?usp=sharing)
 
 ---
 
