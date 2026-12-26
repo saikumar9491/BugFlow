@@ -206,9 +206,17 @@ See [TESTING.md](./TESTING.md) for executed test results and manual verification
 
 ---
 
-## Code0 Development Experience
+## AI Development Experience (Code0)
 
-See [CODE0_EXPERIENCE.md](./CODE0_EXPERIENCE.md) (template ready for genuine Code0 extension activities using `frigga.code0`).
+Required tool: [Code0 VS Code Extension (`frigga.code0`)](https://marketplace.visualstudio.com/items?itemName=frigga.code0)
+
+Planned & documented tasks in [CODE0_EXPERIENCE.md](./CODE0_EXPERIENCE.md) *(results intentionally left blank until completed genuinely in VS Code with Code0)*:
+
+1. Project architecture analysis
+2. MongoDB schema and API development
+3. Authentication and authorization review
+4. React component development and refactoring
+5. Testing, debugging and error handling
 
 ---
 

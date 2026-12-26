@@ -36,6 +36,17 @@ Latest run result: **Passed** (0 errors, 0 chunk-size warnings, initial chunk `3
 
 ---
 
+## Bugs Identified & Fixed During Development
+
+1. **Vitest Mongoose model overwrite (`OverwriteModelError`):** Updated model exports to use `mongoose.models.<Name> || mongoose.model(...)`.
+2. **Relative import path in `generateBugId.js`:** Corrected `./Counter.js` to `../models/Counter.js`.
+3. **Parallel test DB contention:** Added `server/vitest.config.js` with `fileParallelism: false` so integration suites sharing `bugflow_ai_test` run cleanly.
+4. **Error log grouping boundary bug:** Updated `normalizeSignature` in `logParserService.js` from `/\b\d+\b/g` to `/\d+/g` so numbers with unit suffixes (e.g., `5000ms` vs `5012ms`) group into the same error signature.
+5. **NoSQL query parameter hardening:** Sanitized string query params (`status`, `priority`, `severity`, `category`, `search`, `assignedTo`, `reporter`) in `bugController.js` and `projectController.js` to ignore operator objects.
+6. **Mobile navigation accessibility:** Added `aria-expanded={mobileOpen}` to the mobile menu toggle in `PublicLayout.jsx` after live QA check.
+
+---
+
 ## Manual QA Checklist (Status)
 
 - [x] Seed initial Admin via `npm run seed:admin` with real local `.env` credentials (`admin@bugflow.local` seeded to Atlas `bugflow_ai`; password subsequently rotated).
